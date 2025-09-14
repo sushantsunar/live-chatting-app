@@ -42,7 +42,7 @@ src/main/resources/static
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/sushant-sunar/live-chatting-web-app.git
+git clone https://github.com/sushantsunar/live-chatting-app.git
 cd live-chatting-web-app
 ```
 
